@@ -3,8 +3,8 @@ Welcome to the ETboard_Arduino_Level2 wiki!
 # zip and relase
 
 ## zip : vimtor/action-zip
-### https://github.com/vimtor/action-zip
-### 버그: 1depth의 folder명은 지정할 수 없음
+-. https://github.com/vimtor/action-zip
+-.  버그: 1depth의 folder명은 지정할 수 없음
 
 ## release : ncipollo/release-action@v1
 ### 새로운 job으로 시작하면 zip에서 만들었던 파일이 사라지니, 한 개의 job에서 zip file을 만들고 release 해야 함.
